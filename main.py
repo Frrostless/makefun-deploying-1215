@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 
 # The entry: a named witness, a clock pair, and a quiet second beat.
-ENTRY = 'Priya said "ship it, it\'s one flag" at 4:47; by 5:03 the flag had 2,000 users, my weekend had none, and Priya had gone quiet.'
+ENTRY = 'The change was 3 lines; the rollback plan was 47 steps, and step 1 was "find whoever wrote this," so I hid.'
 
 assert 1 <= len(ENTRY) <= 140, len(ENTRY)
 
