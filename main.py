@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 
 # The entry: a named witness, a clock pair, and a quiet second beat.
-ENTRY = 'The change was 3 lines; the rollback plan was 47 steps, and step 1 was "find whoever wrote this," so I hid.'
+ENTRY = 'I called it "a tiny change" 6 times in standup; by Sunday the phrase needed its own postmortem and a lawyer.'
 
 assert 1 <= len(ENTRY) <= 140, len(ENTRY)
 
